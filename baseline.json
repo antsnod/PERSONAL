@@ -1,0 +1,7 @@
+{
+  "winRate": 75,
+  "profitFactor": 1.8,
+  "avgLoss": -420,
+  "stopPts": 18,
+  "_note": "LOOSE STARTER VALUES for sim week. Replace with validated V8.2 sim stats before arming live."
+}

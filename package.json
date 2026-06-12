@@ -1,0 +1,8 @@
+{
+  "name": "btm-command-center",
+  "version": "2.2.0",
+  "main": "mission_control.js",
+  "scripts": { "start": "node mission_control.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.0" }
+}
